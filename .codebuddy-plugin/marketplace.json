@@ -1,0 +1,24 @@
+{
+  "name": "international-ai-deploy-skill",
+  "owner": {
+    "name": "hangtiger",
+    "email": "hangtiger2010@gmail.com"
+  },
+  "description": "WorkBuddy技能 - 一键配置国际AI模型（GPT、Claude、Gemini）",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "international-ai-deploy",
+      "source": "./",
+      "description": "帮助用户配置和部署国际AI模型，只需提供baseurl、provider和api-key即可",
+      "version": "1.0.0",
+      "author": {
+        "name": "hangtiger",
+        "email": "hangtiger2010@gmail.com"
+      },
+      "license": "MIT",
+      "keywords": ["ai", "gpt", "claude", "gemini", "deploy", "model", "openai", "anthropic", "google", "skill"],
+      "category": "ai-tools"
+    }
+  ]
+}
